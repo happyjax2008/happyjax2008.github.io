@@ -2,7 +2,8 @@ html {
     color: blue;
 }
 
-title {
-    color: red;
-    font-size: 20px;
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
